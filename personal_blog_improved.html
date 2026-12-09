@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<!-- IMPROVED: lowercase tags everywhere, consistent and easier to read -->
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- IMPROVED: title now matches the blog name (it said ED_BLOG before) -->
+    <title>JM Blog | Home</title>
+
+    <!-- ADDED: short description, shown by search engines under your title -->
+    <meta name="description" content="Johnny Max's personal blog about student life, web development and fun.">
+
+    <link rel="stylesheet" href="style11 .css">
+</head>
+
+<body>
+
+    <!-- ADDED: <header> and <nav> are semantic tags. They tell browsers and
+         screen readers "this is the top of the page" and "this is the menu". -->
+    <header class="site-header">
+        <div class="container nav-bar">
+            <a href="#top" class="logo">JM<span>Blog</span></a>
+
+            <!-- ADDED: checkbox + label make the mobile ☰ menu work without JavaScript -->
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="menu-icon">&#9776;</label>
+
+            <!-- ADDED: tab menu. href="#profile" jumps to the element with id="profile"
+                 further down this same page. -->
+            <ul class="nav-links">
+                <li><a href="#profile">Profile</a></li>
+                <li><a href="#stories">Stories</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- ADDED: hero banner. id="top" is the target of the logo link above.
+         Only ONE <h1> per page is best practice, so it lives here. -->
+    <section class="hero" id="top">
+        <h1>Welcome to JM Blog</h1>
+        <p>Fun, chill and always learning.</p>
+    </section>
+
+    <!-- ADDED: <main> wraps the unique content of the page -->
+    <main>
+
+        <!-- ADDED: <section> groups related content; id lets the menu link to it -->
+        <section id="profile" class="article">
+            <!-- IMPROVED: headings now follow order (h1 > h2 > h3). Before, they jumped h1, h2, h3, h4, h5 randomly. -->
+            <h2>Profile</h2>
+
+            <!-- IMPROVED: width="AUTO" is invalid HTML, so it was removed.
+                 CSS (class="profile-photo") now sizes the picture and keeps its shape.
+                 ADDED: a more descriptive alt text helps screen readers and shows if the image fails to load. -->
+            <img src="41.jpg" alt="Portrait of Johnny Max" class="profile-photo">
+
+            <h3>Profile Information</h3>
+            <p><strong>Profile name:</strong> Johnny Max</p>
+            <p><strong>Profile age:</strong> 19</p>
+            <p><strong>Vibe status:</strong> fun and chill</p>
+        </section>
+
+        <!-- ADDED: wrapper (class="stories") keeps the post cards centred and aligned -->
+        <section id="stories" class="stories">
+            <h2>Stories</h2>
+
+            <!-- ADDED: each post is an <article>, a self-contained piece of content.
+                 class="post-card" gives it the white card look from style.css -->
+            <article class="post-card">
+                <!-- ADDED: loading="lazy" loads the image only when scrolled near it (faster page) -->
+                <img src="42.jpg" alt="Johnny walking around campus on the first day of college" loading="lazy">
+                <div class="content">
+                    <h3>My First Day at College</h3>
+                    <!-- FIXED: hashtags were "#FRSEHER #FREE VIBES" (typo, and a space breaks a hashtag in two).
+                         ADDED: class="tag" styles each hashtag as a small pill. -->
+                    <p><span class="tag">#FRESHER</span> <span class="tag">#FREEVIBES</span></p>
+                </div>
+            </article>
+
+            <article class="post-card">
+                <img src="43.jpg" alt="Johnny studying at a desk with books and a laptop" loading="lazy">
+                <div class="content">
+                    <h3>A Day in the Life of a Student</h3>
+                    <p><span class="tag">#STUDENTLIFE</span> <span class="tag">#STUDYHARD</span></p>
+                </div>
+            </article>
+        </section>
+
+        <section id="about" class="article">
+            <h2>About Me</h2>
+            <p>Hello! I'm Johnny Max, a 19-year-old student who loves to have fun and stay chill. I'm passionate about web development and always looking for new challenges to take on.</p>
+
+            <h3>Hobbies</h3>
+            <p>When I'm not studying, you can find me playing video games, listening to music, or exploring new places.</p>
+            <p>I'm also a big fan of photography and enjoy capturing moments from my daily life.</p>
+
+            <h3>Interests</h3>
+            <p>In my free time, I like to read books, watch movies, and explore different cultures.</p>
+        </section>
+
+        <section id="contact" class="article">
+            <h2>Contact</h2>
+            <!-- ADDED: mailto: opens the visitor's email app with your address filled in -->
+            <p><strong>Email:</strong> <a href="mailto:johnnymax@example.com">johnnymax@example.com</a></p>
+            <!-- ADDED: tel: lets phone users tap to call (no spaces or dashes in the href) -->
+            <p><strong>Phone:</strong> <a href="tel:+1234567890">123-456-7890</a></p>
+        </section>
+
+    </main>
+
+    <!-- ADDED: <footer> marks the bottom of the page. "Back to top" jumps to id="top". -->
+    <footer class="site-footer">
+        <p>&copy; 2026 JM Blog &bull; <a href="#top">Back to top</a></p>
+    </footer>
+
+</body>
+</html>
